@@ -1,0 +1,5 @@
+/vendor/
+/web/sites/*/settings.local.php
+/web/sites/*/files/
+.ddev/
+.env

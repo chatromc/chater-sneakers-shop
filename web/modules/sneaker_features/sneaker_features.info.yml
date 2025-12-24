@@ -1,0 +1,5 @@
+name: 'Sneaker Features'
+type: module
+description: 'Custom functionaliteit voor de sneaker shop.'
+core_version_requirement: ^10 || ^11
+package: Custom
